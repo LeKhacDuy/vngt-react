@@ -37,7 +37,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
             canonical: `/tours/${slug}`,
         },
         openGraph: {
-            title: `${tour.name} | VNGroup Tourist`,
+            title: `${tour.name} | Vngroup Tourist`,
             description,
             url: `/tours/${slug}`,
             type: 'article',

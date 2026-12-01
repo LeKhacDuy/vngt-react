@@ -37,10 +37,10 @@ export default function InboundIntro() {
                             <h3 className="text-2xl font-bold text-gray-900 mb-2">Overview of Our Inbound Services</h3>
                             <p className="text-gold font-bold italic mb-4 text-lg">Experience Vietnam your way!</p>
                             <p className="text-gray-600 leading-relaxed mb-4">
-                                Tại VNGroup Tourist, chúng tôi cung cấp dịch vụ du lịch inbound chuyên nghiệp, mang đến cho khách hàng trải nghiệm hoàn chỉnh và sâu sắc về Việt Nam. Từ các tour văn hóa và ẩm thực đến du lịch nghỉ dưỡng, wellness và hành hương.
+                                Tại Vngroup Tourist, chúng tôi cung cấp dịch vụ du lịch inbound chuyên nghiệp, mang đến cho khách hàng trải nghiệm hoàn chỉnh và sâu sắc về Việt Nam. Từ các tour văn hóa và ẩm thực đến du lịch nghỉ dưỡng, wellness và hành hương.
                             </p>
                             <p className="text-gray-500 text-sm italic border-t border-gray-100 pt-4">
-                                At VNGroup Tourist, we offer professional inbound travel services, providing our guests with a complete and immersive experience of Vietnam. From cultural and culinary tours to leisure, wellness, and pilgrimage trips.
+                                At Vngroup Tourist, we offer professional inbound travel services, providing our guests with a complete and immersive experience of Vietnam. From cultural and culinary tours to leisure, wellness, and pilgrimage trips.
                             </p>
                         </div>
                     </div>

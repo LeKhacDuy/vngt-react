@@ -4,10 +4,10 @@ import SubcategoryHero from '@/components/tours/SubcategoryHero';
 
 export const metadata: Metadata = {
   title: 'Tour Mùa Hè — Biển Đảo Hấp Dẫn',
-  description: 'Tour mùa hè: biển Phú Quốc, Nử Hoàng, Đà Nẵng, Quỳnh Nhơn và nhiều hơn. Nghỉ hè vui vẽ cùng gia đình cùng VNGroup Tourist.',
+  description: 'Tour mùa hè: biển Phú Quốc, Nử Hoàng, Đà Nẵng, Quỳnh Nhơn và nhiều hơn. Nghỉ hè vui vẽ cùng gia đình cùng Vngroup Tourist.',
   alternates: { canonical: '/tours/summer' },
   openGraph: {
-    title: 'Tour Mùa Hè | VNGroup Tourist',
+    title: 'Tour Mùa Hè | Vngroup Tourist',
     description: 'Tour biển đảo mùa hè: Phú Quốc, Nỿ Hoàng, Đà Nẵng. Đặt ngay!',
     url: '/tours/summer',
     images: [{ url: '/images/og-default.jpg', width: 1200, height: 630 }],

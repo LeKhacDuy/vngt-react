@@ -106,7 +106,9 @@ export default function ContactPage() {
                         </div>
                         <div>
                             <div className="text-xs text-gray-500 uppercase font-semibold">Hotline tư vấn</div>
-                            <div className="text-lg font-bold text-gray-900">0931.867.376</div>
+                            <div className="text-lg font-bold text-gray-900">
+                                <a href="tel:+84818002728" className="hover:text-brand">08.1800.2728</a> · <a href="tel:+84818009757" className="hover:text-brand">08.1800.9757</a>
+                            </div>
                         </div>
                     </div>
                     <div className="bg-white p-6 rounded-2xl shadow-lg flex items-center gap-4 hover:-translate-y-1 transition-transform">
@@ -160,10 +162,10 @@ export default function ContactPage() {
                                             <div className="flex gap-4">
                                                 <MapPin className="w-6 h-6 text-brand mt-1 flex-shrink-0" />
                                                 <div>
-                                                    <h3 className="font-bold text-lg mb-1">Văn phòng đại diện</h3>
+                                                    <h3 className="font-bold text-lg mb-1">Văn phòng giao dịch <span className="font-normal text-gray-400 text-sm">(địa chỉ mới)</span></h3>
                                                     <p className="text-gray-300 text-sm leading-relaxed">
-                                                        93/8 Phạm Văn Hai, Phường 3<br />
-                                                        Quận Tân Bình, TP.HCM
+                                                        93/8 Phạm Văn Hai, Phường Tân Sơn Hoà<br />
+                                                        TP. Hồ Chí Minh
                                                     </p>
                                                 </div>
                                             </div>
@@ -172,8 +174,8 @@ export default function ContactPage() {
                                                 <Phone className="w-6 h-6 text-brand mt-1 flex-shrink-0" />
                                                 <div>
                                                     <h3 className="font-bold text-lg mb-1">Điện thoại</h3>
-                                                    <p className="text-gray-300 text-sm">0931.867.376</p>
-                                                    <p className="text-gray-300 text-sm">0938.322.487</p>
+                                                    <p className="text-gray-300 text-sm">Hotline: <a href="tel:+84818002728" className="hover:text-white">08.1800.2728</a> · <a href="tel:+84818009757" className="hover:text-white">08.1800.9757</a></p>
+                                                    <p className="text-gray-300 text-sm">Điện thoại / Zalo: <a href="tel:+84931867376" className="hover:text-white">0931.867.376</a> · <a href="tel:+84938322487" className="hover:text-white">0938.322.487</a></p>
                                                 </div>
                                             </div>
 

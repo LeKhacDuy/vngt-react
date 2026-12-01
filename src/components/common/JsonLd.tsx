@@ -18,25 +18,36 @@ export default function JsonLd({ data }: JsonLdProps) {
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vngrouptourist.vn';
 
-/** TravelAgency schema for the whole site */
+/**
+ * TravelAgency schema for the whole site. Contents as agreed on 01/12/2026
+ * (contact details sheet from anh Benny); keep in step with vngrouptourist.com.
+ * The sheet named /images/logo.png; the logo file on the site is logo-vngroup-tourist.png.
+ */
 export const travelAgencySchema = {
   '@context': 'https://schema.org',
   '@type': 'TravelAgency',
-  name: 'VNGroup Tourist',
+  '@id': `${siteUrl}/#organization`,
+  name: 'Du lịch Vngroup Tourist',
+  alternateName: 'Vngroup Tourist',
+  legalName: 'CÔNG TY TNHH THƯƠNG MẠI - DỊCH VỤ VÀ DU LỊCH VNGROUP TOURIST',
+  taxID: '0317723953',
+  foundingDate: '2023',
   url: siteUrl,
   logo: `${siteUrl}/images/logo-vngroup-tourist.png`,
-  description:
-    'Công ty du lịch uy tín tại TP.HCM. Chuyên tổ chức tour trong nước, quốc tế, MICE, visa và vé máy bay.',
-  telephone: '+84-931-867-376',
+  email: 'info@vngrouptourist.com',
+  telephone: ['+84818002728', '+84818009757', '+84931867376', '+84938322487'],
   address: {
     '@type': 'PostalAddress',
-    addressLocality: 'Hồ Chí Minh',
+    streetAddress: '93/8 Phạm Văn Hai',
+    addressLocality: 'Phường Tân Sơn Hoà',
+    addressRegion: 'TP. Hồ Chí Minh',
     addressCountry: 'VN',
   },
   sameAs: [
-    'https://www.facebook.com/vngrouptourist',
+    'https://vngrouptourist.com',
+    'https://www.youtube.com/@vngrouptourist',
+    'https://www.tiktok.com/@dulichvngrouptourist',
   ],
-  priceRange: '$$',
 };
 
 /** Tour detail schema */
@@ -70,7 +81,7 @@ export function tourSchema(tour: {
     },
     provider: {
       '@type': 'TravelAgency',
-      name: 'VNGroup Tourist',
+      name: 'Vngroup Tourist',
       url: siteUrl,
     },
   };

@@ -4,10 +4,10 @@ import SubcategoryHero from '@/components/tours/SubcategoryHero';
 
 export const metadata: Metadata = {
   title: 'Tour Mùa Đông — Khám Phá Xứ Tuyết',
-  description: 'Tour mùa đông: khám phá xứ tuyết Đông Âu, Hàn Quốc, Nhật Bản. Trải nghiệm mùa đông kỳ diệu cùng VNGroup Tourist.',
+  description: 'Tour mùa đông: khám phá xứ tuyết Đông Âu, Hàn Quốc, Nhật Bản. Trải nghiệm mùa đông kỳ diệu cùng Vngroup Tourist.',
   alternates: { canonical: '/tours/winter' },
   openGraph: {
-    title: 'Tour Mùa Đông | VNGroup Tourist',
+    title: 'Tour Mùa Đông | Vngroup Tourist',
     description: 'Khám phá xứ tuyết Đông Âu, Hàn Quốc, Nhật Bản mùa đông.',
     url: '/tours/winter',
     images: [{ url: '/images/og-default.jpg', width: 1200, height: 630 }],

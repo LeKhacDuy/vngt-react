@@ -3,10 +3,10 @@ import TourListing from '@/components/tours/TourListing';
 
 export const metadata: Metadata = {
   title: 'Tour Quốc Tế Giá Rẻ Uy Tín',
-  description: 'Khám phá tour quốc tế hấp dẫn: Hàn Quốc, Nhật Bản, Thái Lan, Trung Quốc và nhiều điểm đến hơn. Giá tốt, dịch vụ chuyên nghiệp từ VNGroup Tourist.',
+  description: 'Khám phá tour quốc tế hấp dẫn: Hàn Quốc, Nhật Bản, Thái Lan, Trung Quốc và nhiều điểm đến hơn. Giá tốt, dịch vụ chuyên nghiệp từ Vngroup Tourist.',
   alternates: { canonical: '/tours/international' },
   openGraph: {
-    title: 'Tour Quốc Tế Giá Rẻ Uy Tín | VNGroup Tourist',
+    title: 'Tour Quốc Tế Giá Rẻ Uy Tín | Vngroup Tourist',
     description: 'Tour quốc tế: Hàn Quốc, Nhật Bản, Thái Lan, Trung Quốc. Đặt ngay!',
     url: '/tours/international',
     images: [{ url: '/images/og-default.jpg', width: 1200, height: 630 }],

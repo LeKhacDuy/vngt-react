@@ -5,7 +5,7 @@ import { ChevronDown, ChevronUp, Phone, Mail, MessageCircle, HelpCircle, FileTex
 
 const faqs = [
     {
-        question: "Làm thế nào để đặt tour tại VNGroup Tourist?",
+        question: "Làm thế nào để đặt tour tại Vngroup Tourist?",
         answer: "Bạn có thể đặt tour trực tuyến ngay trên website bằng cách chọn tour mong muốn và nhấn nút 'Đặt ngay'. Ngoài ra, bạn cũng có thể liên hệ qua hotline hoặc Zalo để được nhân viên tư vấn hỗ trợ đặt tour."
     },
     {
@@ -45,7 +45,8 @@ export default function SupportPage() {
                         </div>
                         <h3 className="text-xl font-bold text-gray-900 mb-2">Gọi Hotline</h3>
                         <p className="text-gray-500 mb-4">Hỗ trợ khẩn cấp 24/7</p>
-                        <a href="tel:0931867376" className="text-2xl font-bold text-brand">0931.867.376</a>
+                        <a href="tel:+84818002728" className="block text-2xl font-bold text-brand">08.1800.2728</a>
+                        <a href="tel:+84818009757" className="block text-lg font-bold text-brand">08.1800.9757</a>
                     </div>
 
                     <div className="bg-white p-8 rounded-2xl shadow-lg border-b-4 border-purple-500 text-center hover:-translate-y-1 transition-transform">

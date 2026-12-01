@@ -74,7 +74,7 @@ export default function AboutPage() {
     ];
 
     const timeline = [
-        { year: '2023', title: 'Thành lập', desc: 'Chính thức ra mắt thương hiệu VNGroup Tourist vào ngày 09/03/2023' },
+        { year: '2023', title: 'Thành lập', desc: 'Chính thức ra mắt thương hiệu Vngroup Tourist vào ngày 09/03/2023' },
         { year: '2024', title: 'Mở rộng', desc: 'Mở rộng văn phòng đại diện tại Tân Bình, phát triển mạnh tour quốc tế' },
         { year: '2025', title: 'Bứt phá', desc: 'Đạt mốc 3000+ khách hàng và trở thành đối tác chiến lược của nhiều doanh nghiệp lớn' },
         { year: 'Future', title: 'Vươn xa', desc: 'Hướng tới trở thành Top 10 công ty lữ hành hàng đầu Việt Nam' }
@@ -109,7 +109,7 @@ export default function AboutPage() {
                         </h1>
 
                         <p className="text-xl text-gray-200 mb-8 font-light leading-relaxed max-w-2xl animate-fade-in-up delay-200">
-                            VNGroup Tourist tự hào là người bạn đồng hành tin cậy, mang đến những chuyến đi đầy cảm xúc và dịch vụ chất lượng vượt trội.
+                            Vngroup Tourist tự hào là người bạn đồng hành tin cậy, mang đến những chuyến đi đầy cảm xúc và dịch vụ chất lượng vượt trội.
                         </p>
 
                         <div className="flex gap-4 animate-fade-in-up delay-300">
@@ -164,7 +164,7 @@ export default function AboutPage() {
                 <div className="container mx-auto px-4">
                     <div className="text-center mb-16">
                         <h2 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-4">Chặng đường phát triển</h2>
-                        <p className="text-xl text-gray-600">Hành trình kiến tạo giá trị của VNGroup Tourist</p>
+                        <p className="text-xl text-gray-600">Hành trình kiến tạo giá trị của Vngroup Tourist</p>
                     </div>
 
                     <div className="relative">
@@ -197,7 +197,7 @@ export default function AboutPage() {
                 <div className="container mx-auto px-4">
                     <div className="text-center mb-16">
                         <h2 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-4">Lĩnh vực kinh doanh</h2>
-                        <p className="text-xl text-gray-600">6 mảng dịch vụ cốt lõi của VNGroup Tourist</p>
+                        <p className="text-xl text-gray-600">6 mảng dịch vụ cốt lõi của Vngroup Tourist</p>
                     </div>
 
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -294,7 +294,7 @@ export default function AboutPage() {
                 <div className="container mx-auto px-4">
                     <div className="text-center mb-16">
                         <h2 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-4">Đội ngũ lãnh đạo</h2>
-                        <p className="text-xl text-gray-600">Những con người tâm huyết xây dựng VNGroup Tourist</p>
+                        <p className="text-xl text-gray-600">Những con người tâm huyết xây dựng Vngroup Tourist</p>
                         <div className="w-20 h-1 bg-brand mx-auto mt-6 rounded-full"></div>
                     </div>
 

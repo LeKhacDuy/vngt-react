@@ -48,7 +48,7 @@ export default function CareersPage() {
             <section className="relative h-[500px] flex items-center justify-center overflow-hidden">
                 <Image
                     src="/images/slider2.jpg"
-                    alt="Careers at VNGroup"
+                    alt="Careers at Vngroup"
                     fill
                     className="object-cover"
                 />
@@ -57,7 +57,7 @@ export default function CareersPage() {
                     <span className="inline-block py-1 px-3 rounded-full bg-brand/20 border border-brand text-brand font-bold text-sm mb-4 backdrop-blur-sm">
                         TUYỂN DỤNG
                     </span>
-                    <h1 className="text-5xl md:text-7xl font-bold mb-6">Gia nhập đội ngũ <br /> VNGroup Tourist</h1>
+                    <h1 className="text-5xl md:text-7xl font-bold mb-6">Gia nhập đội ngũ <br /> Vngroup Tourist</h1>
                     <p className="text-xl text-gray-200 max-w-2xl mx-auto mb-8">
                         Cùng chúng tôi kiến tạo những hành trình hạnh phúc và mang lại giá trị cho cộng đồng du lịch Việt Nam.
                     </p>
@@ -71,7 +71,7 @@ export default function CareersPage() {
             <section className="py-20 bg-gray-50">
                 <div className="container mx-auto px-4">
                     <div className="text-center mb-16">
-                        <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Tại sao chọn VNGroup?</h2>
+                        <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Tại sao chọn Vngroup?</h2>
                         <div className="w-20 h-1 bg-brand mx-auto rounded-full"></div>
                     </div>
 

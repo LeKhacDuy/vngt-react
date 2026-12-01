@@ -4,10 +4,10 @@ import JsonLd, { breadcrumbSchema } from '@/components/common/JsonLd';
 export const metadata: Metadata = {
   title: 'Khuyến Mãi Du Lịch — Ưu Đãi Mới Nhất',
   description:
-    'Tổng hợp khuyến mãi du lịch mới nhất từ VNGroup Tourist. Tour trong nước và quốc tế giảm giá sốc, ưu đãi đặc biệt dịp lễ tết. Đặt ngay kẻo hết!',
+    'Tổng hợp khuyến mãi du lịch mới nhất từ Vngroup Tourist. Tour trong nước và quốc tế giảm giá sốc, ưu đãi đặc biệt dịp lễ tết. Đặt ngay kẻo hết!',
   alternates: { canonical: '/promotions' },
   openGraph: {
-    title: 'Khuyến Mãi Du Lịch | VNGroup Tourist',
+    title: 'Khuyến Mãi Du Lịch | Vngroup Tourist',
     description: 'Ưu đãi du lịch mới nhất — Tour giảm giá sốc trong và ngoài nước.',
     url: '/promotions',
     images: [{ url: '/images/og-default.jpg', width: 1200, height: 630 }],

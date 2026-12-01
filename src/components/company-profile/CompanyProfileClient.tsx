@@ -105,7 +105,7 @@ export default function CompanyProfileClient() {
         {
             title: 'Du lịch trong nước',
             subtitle: 'Khám phá trọn vẹn chất Việt',
-            desc: 'VNGroup Tourist mang đến những hành trình khám phá tuyệt vời trên khắp mọi miền đất nước. Chúng tôi thiết kế tour linh hoạt theo sở thích và ngân sách, mang đến sản phẩm mới lạ, độc đáo với chất lượng dịch vụ ổn định 24/7.',
+            desc: 'Vngroup Tourist mang đến những hành trình khám phá tuyệt vời trên khắp mọi miền đất nước. Chúng tôi thiết kế tour linh hoạt theo sở thích và ngân sách, mang đến sản phẩm mới lạ, độc đáo với chất lượng dịch vụ ổn định 24/7.',
             features: [
                 'Thiết kế tour cá nhân hóa & khác biệt',
                 'Đảm bảo chất lượng dịch vụ ổn định mọi thời điểm',
@@ -224,7 +224,7 @@ export default function CompanyProfileClient() {
                     <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
                         <a 
                             href="/documents/company-profile.pdf" 
-                            download="Company profile_VNGroup Tourist.pdf"
+                            download="Company profile_Vngroup Tourist.pdf"
                             className="w-full sm:w-auto px-8 py-4 bg-gradient-to-r from-brand to-brand-hover hover:from-brand hover:to-brand-press text-slate-950 font-bold rounded-full transition-all duration-300 flex items-center justify-center gap-3 shadow-lg shadow-brand/20 hover:shadow-brand/40 hover:-translate-y-0.5"
                         >
                             <Download className="w-5 h-5 stroke-[2.5]" />
@@ -260,10 +260,10 @@ export default function CompanyProfileClient() {
 
                     <div className="text-slate-700 space-y-6 text-base sm:text-lg leading-relaxed font-light">
                         <p>
-                            Lời đầu tiên, <strong className="font-semibold text-slate-950">VNGroup Tourist</strong> xin gửi đến Quý Khách hàng lời chào trân trọng và lời cảm ơn chân thành sâu sắc nhất vì sự quan tâm quý báu mà Quý vị đã dành cho chúng tôi.
+                            Lời đầu tiên, <strong className="font-semibold text-slate-950">Vngroup Tourist</strong> xin gửi đến Quý Khách hàng lời chào trân trọng và lời cảm ơn chân thành sâu sắc nhất vì sự quan tâm quý báu mà Quý vị đã dành cho chúng tôi.
                         </p>
                         <p>
-                            Trong nhịp sống hiện đại, du lịch đã trở thành một nhu cầu thiết yếu để tái tạo năng lượng, gắn kết gia đình và nâng cao đời sống tinh thần. Thấu hiểu sâu sắc điều đó, VNGroup Tourist cam kết kiến tạo và mang đến những sản phẩm du lịch đa dạng, phong phú cùng chất lượng phục vụ vượt trội, đáp ứng cao nhất mọi kỳ vọng của bạn.
+                            Trong nhịp sống hiện đại, du lịch đã trở thành một nhu cầu thiết yếu để tái tạo năng lượng, gắn kết gia đình và nâng cao đời sống tinh thần. Thấu hiểu sâu sắc điều đó, Vngroup Tourist cam kết kiến tạo và mang đến những sản phẩm du lịch đa dạng, phong phú cùng chất lượng phục vụ vượt trội, đáp ứng cao nhất mọi kỳ vọng của bạn.
                         </p>
                         <p>
                             Là một công ty lữ hành trẻ trung và đầy khát vọng, chính thức ra mắt từ ngày <span className="font-semibold text-brand-press">09/03/2023</span>, chúng tôi luôn nhạy bén nắm bắt các xu hướng du lịch hiện đại của thời đại để không ngừng nghiên cứu, cải tiến hệ thống sản phẩm. Với đội ngũ nhân sự giàu kinh nghiệm, nhiệt huyết, được đào tạo chuyên sâu từ các đơn vị lữ hành hàng đầu cùng mạng lưới đối tác chọn lọc kỹ lưỡng, mục tiêu của chúng tôi là mang tới những chuyến đi đầy ắp cảm xúc trọn vẹn nhất.
@@ -275,12 +275,12 @@ export default function CompanyProfileClient() {
 
                     <div className="mt-12 pt-8 border-t border-slate-100 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-6">
                         <div>
-                            <p className="text-slate-500 text-sm">VNGroup Tourist chân thành cảm ơn,</p>
+                            <p className="text-slate-500 text-sm">Vngroup Tourist chân thành cảm ơn,</p>
                             <p className="text-slate-500 text-sm italic">Kính chúc Quý Khách hàng phát triển & thịnh vượng!</p>
                         </div>
                         <div className="text-right">
                             <p className="font-bold text-slate-950 text-lg">Trân trọng,</p>
-                            <p className="font-semibold text-brand-hover uppercase tracking-wide mt-1">Đội ngũ VNGroup Tourist</p>
+                            <p className="font-semibold text-brand-hover uppercase tracking-wide mt-1">Đội ngũ Vngroup Tourist</p>
                         </div>
                     </div>
                 </div>
@@ -305,7 +305,7 @@ export default function CompanyProfileClient() {
                                 </div>
                                 <h3 className="text-2xl font-bold mb-4 text-slate-950">Tầm Nhìn</h3>
                                 <p className="text-slate-600 font-light leading-relaxed">
-                                    VNGroup Tourist hướng đến việc trở thành thương hiệu du lịch được khách hàng yêu thích và tin tưởng nhất tại Việt Nam. Chúng tôi tiên phong kiến tạo những sản phẩm du lịch độc đáo, mang tính nhân văn sâu sắc và chất lượng dịch vụ cao cấp nhất.
+                                    Vngroup Tourist hướng đến việc trở thành thương hiệu du lịch được khách hàng yêu thích và tin tưởng nhất tại Việt Nam. Chúng tôi tiên phong kiến tạo những sản phẩm du lịch độc đáo, mang tính nhân văn sâu sắc và chất lượng dịch vụ cao cấp nhất.
                                 </p>
                             </div>
                         </div>
@@ -347,7 +347,7 @@ export default function CompanyProfileClient() {
                                 </div>
                                 <h3 className="text-2xl font-bold text-slate-950 mb-3">Cam kết Phát triển Bền vững (ESG)</h3>
                                 <p className="text-slate-650 font-light leading-relaxed">
-                                    Ngay từ những ngày đầu thành lập, VNGroup Tourist đã đặt mục tiêu hướng đến sự <strong className="font-semibold text-slate-950">phát triển bền vững</strong>. Chúng tôi lồng ghép các tiêu chuẩn <strong className="text-brand-press">Environment (Môi trường)</strong> – <strong className="text-brand-press">Social (Xã hội)</strong> – <strong className="text-brand-press">Governance (Quản trị)</strong> trong từng hành trình. Vừa mang đến trải nghiệm du lịch ý nghĩa, vừa nỗ lực bảo tồn môi trường điểm đến, tôn vinh văn hóa bản địa và kết nối giúp đỡ cộng đồng địa phương.
+                                    Ngay từ những ngày đầu thành lập, Vngroup Tourist đã đặt mục tiêu hướng đến sự <strong className="font-semibold text-slate-950">phát triển bền vững</strong>. Chúng tôi lồng ghép các tiêu chuẩn <strong className="text-brand-press">Environment (Môi trường)</strong> – <strong className="text-brand-press">Social (Xã hội)</strong> – <strong className="text-brand-press">Governance (Quản trị)</strong> trong từng hành trình. Vừa mang đến trải nghiệm du lịch ý nghĩa, vừa nỗ lực bảo tồn môi trường điểm đến, tôn vinh văn hóa bản địa và kết nối giúp đỡ cộng đồng địa phương.
                                 </p>
                             </div>
                         </div>
@@ -361,7 +361,7 @@ export default function CompanyProfileClient() {
                     <span className="text-brand text-xs font-bold uppercase tracking-widest block mb-3">Kim chỉ nam</span>
                     <h2 className="text-3xl sm:text-5xl font-extrabold text-slate-950">Giá Trị Cốt Lõi - TRUST</h2>
                     <p className="text-slate-500 max-w-2xl mx-auto mt-4 font-light text-base sm:text-lg">
-                        Tại VNGroup Tourist, "TRUST" không đơn giản chỉ là chữ viết tắt, mà còn là tôn chỉ giúp chúng tôi xây dựng một thương hiệu du lịch đáng tin cậy.
+                        Tại Vngroup Tourist, "TRUST" không đơn giản chỉ là chữ viết tắt, mà còn là tôn chỉ giúp chúng tôi xây dựng một thương hiệu du lịch đáng tin cậy.
                     </p>
                     <div className="w-16 h-1 bg-brand mx-auto mt-6 rounded-full"></div>
                 </div>
@@ -582,7 +582,7 @@ export default function CompanyProfileClient() {
                 <div className="container mx-auto px-4 max-w-6xl relative z-10">
                     <div className="text-center mb-16">
                         <span className="text-brand text-xs font-bold uppercase tracking-widest block mb-3">Lý do đồng hành</span>
-                        <h2 className="text-3xl sm:text-5xl font-extrabold">Vì Sao Nên Chọn VNGroup Tourist?</h2>
+                        <h2 className="text-3xl sm:text-5xl font-extrabold">Vì Sao Nên Chọn Vngroup Tourist?</h2>
                         <div className="w-16 h-1 bg-brand mx-auto mt-4 rounded-full"></div>
                     </div>
 
@@ -663,7 +663,7 @@ export default function CompanyProfileClient() {
                         <span className="text-brand text-xs font-bold uppercase tracking-widest block mb-3">Đối tác đồng hành</span>
                         <h2 className="text-3xl sm:text-5xl font-extrabold text-slate-950">Dấu Ấn Hành Trình</h2>
                         <p className="text-slate-500 max-w-2xl mx-auto mt-4 font-light text-sm sm:text-base">
-                            Mỗi hành trình đi qua là một cột mốc, mỗi khoảnh khắc đồng hành là một kỷ niệm đáng trân quý mà VNGroup Tourist vinh dự kiến tạo.
+                            Mỗi hành trình đi qua là một cột mốc, mỗi khoảnh khắc đồng hành là một kỷ niệm đáng trân quý mà Vngroup Tourist vinh dự kiến tạo.
                         </p>
                         <div className="w-16 h-1 bg-brand mx-auto mt-4 rounded-full"></div>
                     </div>
@@ -699,7 +699,7 @@ export default function CompanyProfileClient() {
                     <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
                         <a 
                             href="/documents/company-profile.pdf" 
-                            download="Company profile_VNGroup Tourist.pdf"
+                            download="Company profile_Vngroup Tourist.pdf"
                             className="w-full sm:w-auto px-8 py-4 bg-gradient-to-r from-brand to-brand-hover hover:from-brand hover:to-brand-press text-slate-950 font-bold rounded-full transition-all duration-300 flex items-center justify-center gap-3 shadow-lg shadow-brand/20 cursor-pointer"
                         >
                             <Download className="w-5 h-5 stroke-[2.5]" />

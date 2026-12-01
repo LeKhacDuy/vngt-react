@@ -38,7 +38,16 @@ export default function Header() {
             {/* Top Bar - Hidden on mobile/tablet */}
             <div className="hidden lg:block bg-gradient-to-br from-brand to-brand text-white text-sm py-2">
                 <div className="container mx-auto px-4 flex justify-between items-center h-9">
-                    <p className="font-medium tracking-wide">Hành trình đẳng cấp – Trải nghiệm khác biệt.</p>
+                    {/* Thong tin lien he chot 01/12/2026: 2 hotline moi, so cu giu cho Zalo */}
+                    <p className="font-medium tracking-wide">
+                        Hotline:{' '}
+                        <a href="tel:+84818002728" className="font-bold hover:opacity-80">08.1800.2728</a>
+                        {' · '}
+                        <a href="tel:+84818009757" className="font-bold hover:opacity-80">08.1800.9757</a>
+                        <span className="mx-2 opacity-60">|</span>
+                        Zalo:{' '}
+                        <a href="https://zalo.me/0931867376" target="_blank" rel="noopener noreferrer" className="font-bold hover:opacity-80">0931.867.376</a>
+                    </p>
                     <div className="flex items-center gap-6">
                         <nav>
                             <ul className="flex gap-5">
@@ -63,7 +72,7 @@ export default function Header() {
                             {/* Using the long filename as is for now */}
                             <Image
                                 src="/images/logo-vngroup-tourist.png"
-                                alt="VNGROUP TOURIST"
+                                alt="Vngroup Tourist"
                                 fill
                                 className="object-contain"
                                 priority
@@ -227,7 +236,13 @@ export default function Header() {
 
                     <div className="mt-8 pt-8 border-t border-gray-100 text-center text-gray-400">
                         <p className="flex items-center justify-center gap-2">
-                            <Phone className="w-4 h-4" /> Liên hệ: 0931 867 376
+                            <Phone className="w-4 h-4" /> Hotline:{' '}
+                            <a href="tel:+84818002728" className="font-semibold text-brand">08.1800.2728</a>
+                            {' · '}
+                            <a href="tel:+84818009757" className="font-semibold text-brand">08.1800.9757</a>
+                        </p>
+                        <p className="mt-2">
+                            Zalo: <a href="https://zalo.me/0931867376" target="_blank" rel="noopener noreferrer" className="font-semibold text-brand">0931.867.376</a>
                         </p>
                     </div>
                 </div>

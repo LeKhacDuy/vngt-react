@@ -432,7 +432,7 @@ export default function SurveyPage() {
         <div className="sv-footer-bar" style={{ marginTop: 60, paddingTop: 32, borderTop: '1px solid #E2E8F0', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 12 }}>
           <div>
             <p style={{ fontWeight: 800, color: '#2A2622', fontSize: 14 }}>VNGROUP TOURIST</p>
-            <p style={{ color: '#A0AEC0', fontSize: 12, marginTop: 2 }}>93/8 Phạm Văn Hai, Tân Bình, TP.HCM</p>
+            <p style={{ color: '#A0AEC0', fontSize: 12, marginTop: 2 }}>93/8 Phạm Văn Hai, Phường Tân Sơn Hoà, TP. Hồ Chí Minh</p>
           </div>
           <p style={{ color: '#A0AEC0', fontSize: 12 }}>info@vngrouptourist.com</p>
         </div>

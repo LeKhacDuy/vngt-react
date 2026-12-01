@@ -185,7 +185,7 @@ export default function PromotionsPage() {
                         Đừng bỏ lỡ ưu đãi hấp dẫn! 🎁
                     </h2>
                     <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
-                        Đăng ký nhận thông tin về các chương trình khuyến mãi mới nhất từ VNGroup Tourist
+                        Đăng ký nhận thông tin về các chương trình khuyến mãi mới nhất từ Vngroup Tourist
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center max-w-xl mx-auto">
                         <input

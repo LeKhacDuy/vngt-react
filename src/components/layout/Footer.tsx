@@ -11,13 +11,16 @@ export default function Footer() {
                 <div className="container mx-auto px-4">
                     {/* Top Section */}
                     <div className="flex flex-col lg:flex-row justify-between items-start lg:items-end pb-10 border-b border-white/10 mb-10 gap-5 lg:gap-0">
-                        <h2 className="text-[28px] font-bold leading-tight text-white max-w-xl">
-                            CÔNG TY TNHH THƯƠNG MẠI -<br />DỊCH VỤ VÀ DU LỊCH VNGROUP TOURIST
-                        </h2>
+                        <div className="max-w-xl">
+                            <h2 className="text-[28px] font-bold leading-tight text-white">
+                                CÔNG TY TNHH THƯƠNG MẠI -<br />DỊCH VỤ VÀ DU LỊCH VNGROUP TOURIST
+                            </h2>
+                            <p className="mt-3 text-sm text-gray-400">MST: 0317723953 · GPLHQT số 79-1680/2023/TCDL-GP LHQT</p>
+                        </div>
                         <div className="relative w-[300px] h-[60px] lg:w-[486px] lg:h-[96px] bg-white/5 rounded-2xl p-2 backdrop-blur-sm">
                             <Image
                                 src="/images/logo-vngroup-tourist-sang.png"
-                                alt="VNGROUP TOURIST"
+                                alt="Vngroup Tourist"
                                 fill
                                 className="object-contain object-right-bottom"
                             />
@@ -30,17 +33,28 @@ export default function Footer() {
                         <div>
                             <h4 className="text-base font-bold mb-6 uppercase text-brand">thông tin liên hệ</h4>
                             <ul className="space-y-4">
+                                {/* Thong tin lien he chot 01/12/2026 */}
                                 <li className="flex items-start gap-2">
                                     <MapPin className="w-5 h-5 text-brand flex-shrink-0" />
-                                    <span className="text-gray-300 text-[15px]">93/8 Phạm Văn Hai, Phường Tân Sơn Hoà, TP Hồ Chí Minh Việt Nam</span>
+                                    <span className="text-gray-300 text-[15px]">Văn phòng giao dịch (địa chỉ mới): 93/8 Phạm Văn Hai, Phường Tân Sơn Hoà, TP. Hồ Chí Minh</span>
                                 </li>
-                                <li className="flex items-center gap-2">
-                                    <Mail className="w-5 h-5 text-brand flex-shrink-0" />
-                                    <span className="text-gray-300 text-[15px]">info@vngrouptourist.com</span>
-                                </li>
-                                <li className="flex items-center gap-2">
+                                <li className="flex items-start gap-2">
                                     <Phone className="w-5 h-5 text-brand flex-shrink-0" />
-                                    <span className="text-gray-300 text-[15px]">0931.867.376 - 0938.322.487</span>
+                                    <span className="text-gray-300 text-[15px]">
+                                        Hotline: <a href="tel:+84818002728" className="hover:text-brand">08.1800.2728</a> · <a href="tel:+84818009757" className="hover:text-brand">08.1800.9757</a>
+                                    </span>
+                                </li>
+                                <li className="flex items-start gap-2">
+                                    <Phone className="w-5 h-5 text-brand flex-shrink-0" />
+                                    <span className="text-gray-300 text-[15px]">
+                                        Điện thoại / Zalo: <a href="tel:+84931867376" className="hover:text-brand">0931.867.376</a> · <a href="tel:+84938322487" className="hover:text-brand">0938.322.487</a>
+                                    </span>
+                                </li>
+                                <li className="flex items-start gap-2">
+                                    <Mail className="w-5 h-5 text-brand flex-shrink-0" />
+                                    <span className="text-gray-300 text-[15px]">
+                                        Email: <a href="mailto:info@vngrouptourist.com" className="hover:text-brand">info@vngrouptourist.com</a> · Website: vngrouptourist.vn
+                                    </span>
                                 </li>
                             </ul>
 
@@ -125,7 +139,7 @@ export default function Footer() {
             {/* Copyright */}
             <div className="bg-black/20 border-t border-white/10 py-4">
                 <div className="container mx-auto px-4 text-center">
-                    <span className="text-sm text-gray-400">© All Right Reserved</span>
+                    <span className="text-sm text-gray-400">© 2026 Vngroup Tourist. Bảo lưu mọi quyền.</span>
                 </div>
             </div>
         </footer>

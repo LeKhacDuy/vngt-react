@@ -341,7 +341,7 @@ export default function HeroSection() {
                         <span className="text-brand-tint">Trải Nghiệm Khác Biệt</span>
                     </h1>
                     <p className="text-[13px] sm:text-base text-white/90 font-medium max-w-md mx-auto leading-relaxed drop-shadow-[0_2px_8px_rgba(0,0,0,0.4)]">
-                        VNGroup Tourist — Chuyên tổ chức tour trong nước &amp; quốc tế uy tín, tour MICE, dịch vụ Visa hàng đầu tại TP.HCM.
+                        Vngroup Tourist — Chuyên tổ chức tour trong nước &amp; quốc tế uy tín, tour MICE, dịch vụ Visa hàng đầu tại TP.HCM.
                     </p>
                 </div>
 

@@ -301,7 +301,7 @@ export default function VisaLandingPage() {
                     >
                         Tư vấn hồ sơ ngay
                     </button>
-                    <p className="mt-6 text-sm opacity-70">Hoặc gọi hotline: <strong className="text-white">0931 867 376</strong> để được hỗ trợ gấp</p>
+                    <p className="mt-6 text-sm opacity-70">Hoặc gọi hotline: <strong className="text-white">08.1800.2728</strong> để được hỗ trợ gấp</p>
                 </div>
             </section>
 

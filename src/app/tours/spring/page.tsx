@@ -4,10 +4,10 @@ import SubcategoryHero from '@/components/tours/SubcategoryHero';
 
 export const metadata: Metadata = {
   title: 'Tour Mùa Xuân — Hành Trình Đầu Năm',
-  description: 'Tour du lịch mùa xuân: những điểm đến đẹp nhất mùa hoa nở. Đặt tour mùa xuân ưu đãi cùng VNGroup Tourist ngay hôm nay!',
+  description: 'Tour du lịch mùa xuân: những điểm đến đẹp nhất mùa hoa nở. Đặt tour mùa xuân ưu đãi cùng Vngroup Tourist ngay hôm nay!',
   alternates: { canonical: '/tours/spring' },
   openGraph: {
-    title: 'Tour Mùa Xuân | VNGroup Tourist',
+    title: 'Tour Mùa Xuân | Vngroup Tourist',
     description: 'Khám phá những hành trình đẹp nhất mùa xuân.',
     url: '/tours/spring',
     images: [{ url: '/images/og-default.jpg', width: 1200, height: 630 }],

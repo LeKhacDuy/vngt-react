@@ -4,10 +4,10 @@ import SubcategoryHero from '@/components/tours/SubcategoryHero';
 
 export const metadata: Metadata = {
   title: 'Tour Mini Group — Nhóm Nhỏ Tiện Lợi',
-  description: 'Tour mini group dành cho nhóm nhỏ từ 6-15 người. Linh hoạt lịch trình, dịch vụ cá nhân hóa, trải nghiệm sâu hơn cùng VNGroup Tourist.',
+  description: 'Tour mini group dành cho nhóm nhỏ từ 6-15 người. Linh hoạt lịch trình, dịch vụ cá nhân hóa, trải nghiệm sâu hơn cùng Vngroup Tourist.',
   alternates: { canonical: '/tours/mini-group' },
   openGraph: {
-    title: 'Tour Mini Group | VNGroup Tourist',
+    title: 'Tour Mini Group | Vngroup Tourist',
     description: 'Tour nhóm nhỏ 6-15 người. Linh hoạt, cá nhân hóa, trải nghiệm sâu.',
     url: '/tours/mini-group',
     images: [{ url: '/images/og-default.jpg', width: 1200, height: 630 }],

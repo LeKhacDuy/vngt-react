@@ -5,29 +5,29 @@ import { Heart, Users, Star, MessageCircle, ThumbsUp, ShieldCheck, PhoneCall, Ch
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: 'Vì sao khách hàng chọn VNGroup Tourist | Đánh giá chân thực',
-    description: 'Khám phá lý do hàng ngàn khách hàng tin tưởng lựa chọn VNGroup Tourist. Xem đánh giá chân thực, review lịch trình, chất lượng hướng dẫn viên và dịch vụ tận tâm.',
-    keywords: ['VNGroup Tourist', 'Review VNGroup Tourist', 'Đánh giá VNGroup Tourist', 'Công ty du lịch uy tín', 'Tour du lịch chất lượng', 'Feedback khách hàng du lịch'],
+    title: 'Vì sao khách hàng chọn Vngroup Tourist | Đánh giá chân thực',
+    description: 'Khám phá lý do hàng ngàn khách hàng tin tưởng lựa chọn Vngroup Tourist. Xem đánh giá chân thực, review lịch trình, chất lượng hướng dẫn viên và dịch vụ tận tâm.',
+    keywords: ['Vngroup Tourist', 'Review Vngroup Tourist', 'Đánh giá Vngroup Tourist', 'Công ty du lịch uy tín', 'Tour du lịch chất lượng', 'Feedback khách hàng du lịch'],
     openGraph: {
-        title: 'Vì sao khách hàng chọn VNGroup Tourist?',
-        description: 'Đừng chỉ nghe chúng tôi nói, hãy xem khách hàng cảm nhận gì sau mỗi chuyến đi cùng VNGroup Tourist. Dịch vụ tận tâm, lịch trình chu đáo.',
+        title: 'Vì sao khách hàng chọn Vngroup Tourist?',
+        description: 'Đừng chỉ nghe chúng tôi nói, hãy xem khách hàng cảm nhận gì sau mỗi chuyến đi cùng Vngroup Tourist. Dịch vụ tận tâm, lịch trình chu đáo.',
         type: 'website',
         locale: 'vi_VN',
         url: '/why-choose-us',
-        siteName: 'VNGroup Tourist',
+        siteName: 'Vngroup Tourist',
         images: [
             {
                 url: '/images/og-default.jpg',
                 width: 1200,
                 height: 630,
-                alt: 'Khách hàng đánh giá VNGroup Tourist',
+                alt: 'Khách hàng đánh giá Vngroup Tourist',
             }
         ]
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Vì sao khách hàng chọn VNGroup Tourist?',
-        description: 'Đừng chỉ nghe chúng tôi nói, hãy xem khách hàng cảm nhận gì sau mỗi chuyến đi cùng VNGroup Tourist.',
+        title: 'Vì sao khách hàng chọn Vngroup Tourist?',
+        description: 'Đừng chỉ nghe chúng tôi nói, hãy xem khách hàng cảm nhận gì sau mỗi chuyến đi cùng Vngroup Tourist.',
     },
     alternates: {
         canonical: '/why-choose-us',
@@ -66,7 +66,7 @@ export default function WhyChooseUsPage() {
                     
                     <h1 className="text-4xl lg:text-6xl font-bold text-white mb-6 leading-tight animate-fade-in-up delay-100 max-w-4xl mx-auto">
                         VÌ SAO KHÁCH HÀNG LẠI CHỌN <br />
-                        <span className="text-yellow-300">VNGroup Tourist?</span>
+                        <span className="text-yellow-300">Vngroup Tourist?</span>
                     </h1>
                     
                     <p className="text-xl lg:text-2xl text-white/90 font-light leading-relaxed max-w-3xl mx-auto animate-fade-in-up delay-200">
@@ -117,7 +117,7 @@ export default function WhyChooseUsPage() {
                     <div className="max-w-4xl mx-auto bg-gradient-to-br from-brand/10 to-brand/5 rounded-3xl p-10 md:p-16 border border-brand/20 relative">
                         <MessageCircle className="absolute top-8 left-8 w-12 h-12 text-brand/20" />
                         <p className="text-2xl md:text-3xl text-gray-800 font-medium leading-relaxed text-center relative z-10">
-                            "Với VNGroup Tourist, một chuyến đi không chỉ là lịch trình, khách sạn hay điểm tham quan. Đó còn là cách mình chăm sóc khách trong suốt hành trình, xử lý từng chi tiết nhỏ và để khách trở về với cảm giác: <span className="text-brand font-bold">đi đáng tiền, được quan tâm, và muốn quay lại.</span>"
+                            "Với Vngroup Tourist, một chuyến đi không chỉ là lịch trình, khách sạn hay điểm tham quan. Đó còn là cách mình chăm sóc khách trong suốt hành trình, xử lý từng chi tiết nhỏ và để khách trở về với cảm giác: <span className="text-brand font-bold">đi đáng tiền, được quan tâm, và muốn quay lại.</span>"
                         </p>
                     </div>
                 </div>
@@ -128,7 +128,7 @@ export default function WhyChooseUsPage() {
                 <div className="container mx-auto px-4">
                     <div className="text-center mb-12">
                         <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
-                            Lướt tiếp để xem feedback thật từ khách hàng nhà VNGroup Tourist nha ✨
+                            Lướt tiếp để xem feedback thật từ khách hàng nhà Vngroup Tourist nha ✨
                         </h2>
                         <div className="w-24 h-1 bg-brand mx-auto rounded-full mt-6"></div>
                     </div>
@@ -180,7 +180,7 @@ export default function WhyChooseUsPage() {
 
                             <div className="mt-12 flex flex-wrap justify-center gap-3">
                                 {[
-                                    '#VNGroupTourist', 
+                                    '#VngroupTourist', 
                                     '#FeedbackKhachHang', 
                                     '#ReviewTour', 
                                     '#TourTrungQuoc', 

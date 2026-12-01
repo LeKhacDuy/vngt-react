@@ -22,7 +22,7 @@ export default function FloatingContact() {
 
     const zaloLink = "https://zalo.me/0931867376";
     const messengerLink = "https://m.me/vngrouptourist";
-    const hotline = "tel:0931867376";
+    const hotline = "tel:+84818002728"; // hotline chinh, chot 01/12/2026
 
     return (
         <div className={`fixed bottom-6 right-6 z-50 flex flex-col gap-4 transition-all duration-300 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0 pointer-events-none'}`}>

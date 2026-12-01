@@ -120,7 +120,7 @@ export default function ArticleDetailPage() {
                                     <div className="mt-8 p-6 bg-brand/10 rounded-2xl border border-brand/20">
                                         <h3 className="text-lg font-bold text-gray-900 mb-2">📞 Liên hệ tư vấn</h3>
                                         <p className="text-gray-600 mb-0">
-                                            Hotline: <strong className="text-brand">0931 867 376</strong><br />
+                                            Hotline: <strong className="text-brand">08.1800.2728 · 08.1800.9757</strong><br />
                                             Email: <strong className="text-brand">info@vngrouptourist.com</strong>
                                         </p>
                                     </div>

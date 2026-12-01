@@ -290,15 +290,22 @@ export default function TourDetailView({ tour, articles = [] }: TourDetailViewPr
                     <div className="bg-white rounded-2xl p-6 shadow-sm sticky top-24">
                         <h3 className="font-bold text-lg mb-4 text-gray-900">Hỗ trợ tư vấn</h3>
                         <div className="space-y-4">
-                            <a href="tel:0931867376" className="flex items-center gap-3 p-4 bg-brand/5 rounded-xl hover:bg-brand/10 transition-colors group">
-                                <div className="w-10 h-10 rounded-full bg-brand flex items-center justify-center text-white shadow-lg shadow-brand/30 group-hover:scale-110 transition-transform">
+                            <div className="flex items-center gap-3 p-4 bg-brand/5 rounded-xl">
+                                <div className="w-10 h-10 rounded-full bg-brand flex items-center justify-center text-white shadow-lg shadow-brand/30 flex-shrink-0">
                                     <Phone className="w-5 h-5" />
                                 </div>
                                 <div>
                                     <p className="text-sm text-gray-500">Hotline 24/7</p>
-                                    <p className="font-bold text-gray-900 text-lg">0931 867 376</p>
+                                    <p className="font-bold text-gray-900 text-lg">
+                                        <a href="tel:+84818002728" className="hover:text-brand">08.1800.2728</a>
+                                        {' · '}
+                                        <a href="tel:+84818009757" className="hover:text-brand">08.1800.9757</a>
+                                    </p>
+                                    <p className="text-sm text-gray-600">
+                                        Zalo <a href="https://zalo.me/0931867376" target="_blank" rel="noopener noreferrer" className="font-semibold hover:text-brand">0931.867.376</a>
+                                    </p>
                                 </div>
-                            </a>
+                            </div>
                             <a href="mailto:info@vngrouptourist.com" className="flex items-center gap-3 p-4 bg-blue-50 rounded-xl hover:bg-blue-100 transition-colors group">
                                 <div className="w-10 h-10 rounded-full bg-blue-600 flex items-center justify-center text-white shadow-lg shadow-blue-600/30 group-hover:scale-110 transition-transform">
                                     <Mail className="w-5 h-5" />

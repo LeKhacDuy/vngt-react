@@ -3,10 +3,10 @@ import TourListing from '@/components/tours/TourListing';
 
 export const metadata: Metadata = {
   title: 'Tour Khuyến Mãi — Ưu Đãi Hấp Dẫn',
-  description: 'Săn ngay tour du lịch khuyến mãi giá sốc từ VNGroup Tourist. Tour trong nước và quốc tế với ưu đãi đặc biệt, giảm giá lên đến 30%.',
+  description: 'Săn ngay tour du lịch khuyến mãi giá sốc từ Vngroup Tourist. Tour trong nước và quốc tế với ưu đãi đặc biệt, giảm giá lên đến 30%.',
   alternates: { canonical: '/tours/promotion' },
   openGraph: {
-    title: 'Tour Khuyến Mãi Giá Sốc | VNGroup Tourist',
+    title: 'Tour Khuyến Mãi Giá Sốc | Vngroup Tourist',
     description: 'Tour khuyến mãi giảm đến 30%. Đặt ngay kẻo hết!',
     url: '/tours/promotion',
     images: [{ url: '/images/og-default.jpg', width: 1200, height: 630 }],

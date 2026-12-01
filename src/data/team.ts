@@ -15,7 +15,7 @@ export const teamMembers: TeamMember[] = [
         id: '1',
         name: 'Jenny Bích',
         position: 'Giám Đốc',
-        bio: 'Người sáng lập và lãnh đạo VNGroup Tourist, với tầm nhìn chiến lược xây dựng thương hiệu du lịch uy tín hàng đầu Việt Nam.',
+        bio: 'Người sáng lập và lãnh đạo Vngroup Tourist, với tầm nhìn chiến lược xây dựng thương hiệu du lịch uy tín hàng đầu Việt Nam.',
         image: '/images/benbich/cbich.jpg',
         social: {}
     },
@@ -23,7 +23,7 @@ export const teamMembers: TeamMember[] = [
         id: '2',
         name: 'Benny',
         position: 'Phó Giám Đốc',
-        bio: 'Đồng hành cùng VNGroup Tourist từ những ngày đầu, chịu trách nhiệm điều phối hoạt động và phát triển kinh doanh toàn diện.',
+        bio: 'Đồng hành cùng Vngroup Tourist từ những ngày đầu, chịu trách nhiệm điều phối hoạt động và phát triển kinh doanh toàn diện.',
         image: '/images/benbich/aben.jpg',
         social: {}
     },

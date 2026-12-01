@@ -106,8 +106,8 @@ export function moTaTour(tour: DuLieuMoTa): string {
     // Phần đóng: giá và hotline
     const gia = dinhDangGia(tour.price);
     const phanDong = gia
-        ? `Giá từ ${gia}. Hotline 0931 867 376.`
-        : 'Liên hệ 0931 867 376 để nhận báo giá.';
+        ? `Giá từ ${gia}. Hotline 08.1800.2728.`
+        : 'Liên hệ 08.1800.2728 để nhận báo giá.';
 
     // Phần giữa: điểm nổi bật, lấp phần còn lại
     const conLai = DAI_TOI_DA - phanMo.length - phanDong.length - 4;

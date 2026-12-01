@@ -50,7 +50,7 @@ export default function WhyChooseUs() {
                         Thành viên của các <span className="text-brand">Hiệp Hội</span>
                     </h2>
                     <p className="text-gray-500 max-w-2xl mx-auto text-lg">
-                        VNGroup Tourist tự hào là thành viên chính thức của các hiệp hội, câu lạc bộ doanh nhân uy tín hàng đầu Việt Nam.
+                        Vngroup Tourist tự hào là thành viên chính thức của các hiệp hội, câu lạc bộ doanh nhân uy tín hàng đầu Việt Nam.
                     </p>
                 </div>
 

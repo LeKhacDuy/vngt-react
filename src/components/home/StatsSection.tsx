@@ -40,7 +40,7 @@ export default function StatsSection() {
                                 <span className="text-brand-hover font-bold uppercase tracking-wider text-xs">Về chúng tôi</span>
                             </div>
                             <h2 className="text-2xl md:text-3xl font-extrabold text-gray-850 tracking-tight mb-2 uppercase">
-                                VNGroup Tourist — Công ty du lịch uy tín tại TP.HCM
+                                Vngroup Tourist — Công ty du lịch uy tín tại TP.HCM
                             </h2>
                             <p className="text-sm md:text-base font-bold text-brand-hover mb-6">
                                 Hành trình đẳng cấp – Trải nghiệm khác biệt
@@ -48,18 +48,18 @@ export default function StatsSection() {
                             
                             <div className="text-gray-600 leading-relaxed space-y-4 text-sm md:text-base max-w-4xl">
                                 <p>
-                                    Chào mừng bạn đến với <strong>VNGroup Tourist</strong>, người đồng hành tin cậy trên mọi hành trình khám phá. 
+                                    Chào mừng bạn đến với <strong>Vngroup Tourist</strong>, người đồng hành tin cậy trên mọi hành trình khám phá. 
                                     Chúng tôi tự hào là đơn vị chuyên nghiệp trong việc cung cấp các <strong>tour du lịch trong nước</strong> và 
                                     <strong> tour du lịch quốc tế</strong> với chất lượng dịch vụ đẳng cấp 4-5 sao.
                                 </p>
                                 <p>
-                                    Với đội ngũ nhân sự tận tâm và am hiểu sâu sắc về điểm đến, VNGroup Tourist mang đến cho khách hàng những trải nghiệm khác biệt tại 
+                                    Với đội ngũ nhân sự tận tâm và am hiểu sâu sắc về điểm đến, Vngroup Tourist mang đến cho khách hàng những trải nghiệm khác biệt tại 
                                     <strong> Hàn Quốc</strong>, <strong>Nhật Bản</strong>, <strong>Thái Lan</strong>, <strong>Trung Quốc</strong>, và khắp các vùng miền Việt Nam. 
                                     Bên cạnh các tour trọn gói, chúng tôi còn cung cấp dịch vụ <strong>visa du lịch</strong>, vé máy bay và tổ chức 
                                     <strong> tour MICE</strong> (hội thảo, teambuilding) chuyên nghiệp cho doanh nghiệp.
                                 </p>
                                 <p>
-                                    Hãy để VNGroup Tourist biến mỗi chuyến đi của bạn thành một kỷ niệm đáng nhớ. Liên hệ ngay Hotline <strong>0931 867 376</strong> để được tư vấn miễn phí!
+                                    Hãy để Vngroup Tourist biến mỗi chuyến đi của bạn thành một kỷ niệm đáng nhớ. Liên hệ ngay Hotline <strong>08.1800.2728</strong> để được tư vấn miễn phí!
                                 </p>
                             </div>
                         </div>
@@ -91,7 +91,7 @@ export default function StatsSection() {
                             <div className="relative w-full h-full aspect-square">
                                 <Image 
                                     src="/images/logo-vngroup-tourist.png" 
-                                    alt="VNGroup Tourist Logo" 
+                                    alt="Vngroup Tourist Logo" 
                                     fill 
                                     className="object-contain p-2"
                                     priority

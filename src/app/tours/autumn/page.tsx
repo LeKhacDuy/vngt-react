@@ -4,11 +4,11 @@ import SubcategoryHero from '@/components/tours/SubcategoryHero';
 
 export const metadata: Metadata = {
   title: 'Tour Mùa Thu — Lá Đỏ Rực Rỡ',
-  description: 'Tour mùa thu: ngắm lá đỏ Nhật Bản, Hàn Quốc, khám phá những hành trình đẹp tươi mùa thu cùng VNGroup Tourist.',
+  description: 'Tour mùa thu: ngắm lá đỏ Nhật Bản, Hàn Quốc, khám phá những hành trình đẹp tươi mùa thu cùng Vngroup Tourist.',
   alternates: { canonical: '/tours/autumn' },
   openGraph: {
-    title: 'Tour Mùa Thu | VNGroup Tourist',
-    description: 'Ngắm lá đỏ mùa thu Nhật Bản, Hàn Quốc cùng VNGroup Tourist.',
+    title: 'Tour Mùa Thu | Vngroup Tourist',
+    description: 'Ngắm lá đỏ mùa thu Nhật Bản, Hàn Quốc cùng Vngroup Tourist.',
     url: '/tours/autumn',
     images: [{ url: '/images/og-default.jpg', width: 1200, height: 630 }],
   },
