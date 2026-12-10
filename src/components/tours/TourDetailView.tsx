@@ -221,7 +221,7 @@ export default function TourDetailView({ tour, articles = [] }: TourDetailViewPr
                         <h2 className="text-2xl font-bold text-gray-900 mb-6 flex items-center gap-2">
                             <Star className="w-6 h-6 text-yellow-400 fill-current" /> Dịch vụ bao gồm
                         </h2>
-                        {tour.inclusions ? (
+                        {tour.inclusions?.length ? (
                             <ul className="grid grid-cols-1 md:grid-cols-2 gap-3">
                                 {tour.inclusions.map((item, i) => (
                                     <li key={i} className="flex gap-3 text-gray-700 bg-gray-50 p-3 rounded-lg">
@@ -257,7 +257,7 @@ export default function TourDetailView({ tour, articles = [] }: TourDetailViewPr
                     <div className="bg-white rounded-2xl p-6 lg:p-8 shadow-sm">
                         <h2 className="text-2xl font-bold text-gray-900 mb-8 border-l-4 border-brand pl-4">Lịch trình chi tiết</h2>
 
-                        {tour.itinerary ? (
+                        {tour.itinerary?.length ? (
                             <div className="border-l-2 border-brand/30 ml-3 space-y-10 pl-8 relative">
                                 {tour.itinerary.map((day, idx) => (
                                     <div key={idx} className="relative group">

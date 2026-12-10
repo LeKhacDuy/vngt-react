@@ -138,6 +138,18 @@ export const tourService = {
     },
 
     getBySlug: async (slug: string) => {
+        // Link dạng số (/tours/562) là id: lấy thẳng bản đầy đủ. Trước đây id được
+        // tìm trong danh sách rút gọn nên trang tour không có lịch trình.
+        const id = decodeURIComponent(slug).trim();
+        if (/^\d+$/.test(id)) {
+            try {
+                const idRes = await api.get<any, { data: any }>(`/tours/${id}`);
+                if (idRes?.data) return { data: transformTourData(idRes.data) };
+            } catch {
+                // Không lấy được theo id thì thử tiếp các cách bên dưới
+            }
+        }
+
         // Đường chính: hỏi thẳng backend một tour theo mã.
         // Trước đây hàm này tải toàn bộ danh sách tour rồi lọc ở trình duyệt.
         // Next.js có prefetch các link tour trên trang chủ, nên mỗi lần khách
@@ -186,17 +198,6 @@ export const tourService = {
             }
         }
 
-        // Fallback: If search by slug fails, try getting by ID directly if it looks like an ID
-        // This is a last resort call to the specific ID endpoint
-        if (!isNaN(Number(slug))) {
-            try {
-                const idRes = await api.get<any, { data: any }>(`/tours/${slug}`);
-                if (idRes.data) return { data: transformTourData(idRes.data) };
-            } catch (e) {
-                // ignore error
-            }
-        }
-
         return { data: null };
     },
 
@@ -229,6 +230,13 @@ const fixBrand = (v: any): any =>
     : Array.isArray(v) ? v.map(fixBrand)
     : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, fixBrand(x)]))
     : v;
+
+// "Ngày 1: TP.HCM – THƯỢNG HẢI". Nhiều tour đã ghi sẵn "NGÀY 1" trong tiêu đề thì giữ nguyên.
+const tieuDeNgay = (ngay?: number, tieuDe?: string): string => {
+    const t = (tieuDe || '').trim();
+    if (!ngay || /^ngày\s*\d/i.test(t.normalize('NFC'))) return t || 'Lịch trình';
+    return t ? `Ngày ${ngay}: ${t}` : `Ngày ${ngay}`;
+};
 
 const transformTourData = (rawData: any): Tour => {
     const apiData = fixBrand(rawData);
@@ -278,7 +286,7 @@ const transformTourData = (rawData: any): Tour => {
 
         return {
             day: it.day_number || 0,
-            title: it.title || `Ngày ${it.day_number}`,
+            title: tieuDeNgay(it.day_number, it.title),
             description: desc.trim(),
             image: getImageUrl(it.image) // Assuming itinerary has image, or fallback
         };

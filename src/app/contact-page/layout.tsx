@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import JsonLd, { breadcrumbSchema } from '@/components/common/JsonLd';
 
 export const metadata: Metadata = {
-  title: 'Liên Hệ — Vngroup Tourist',
+  title: { absolute: 'Liên Hệ — Vngroup Tourist' },
   description:
     'Liên hệ Vngroup Tourist để được tư vấn tour du lịch miễn phí. Hotline: 08.1800.2728 · 08.1800.9757. Văn phòng: 93/8 Phạm Văn Hai, Phường Tân Sơn Hoà, TP. Hồ Chí Minh.',
   alternates: { canonical: '/contact-page' },

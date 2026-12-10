@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import JsonLd, { breadcrumbSchema } from '@/components/common/JsonLd';
 
 export const metadata: Metadata = {
-  title: 'Hỗ Trợ Khách Hàng — Vngroup Tourist',
+  title: { absolute: 'Hỗ Trợ Khách Hàng — Vngroup Tourist' },
   description:
     'Trung tâm hỗ trợ khách hàng Vngroup Tourist. Giải đáp thắc mắc về tour, đặt chỗ, hủy tour, hoàn tiền và các vấn đề liên quan. Hỗ trợ 24/7.',
   alternates: { canonical: '/support-page' },
