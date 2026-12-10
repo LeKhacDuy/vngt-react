@@ -222,7 +222,16 @@ export const tourService = {
 };
 
 // Adapter function to transform API response to clean Tour interface
-const transformTourData = (apiData: any): Tour => {
+// Tour text entered in the admin still says "VNGroup Tourist"; the brand is written
+// "Vngroup Tourist" (contact sheet of 01/12/2026). Shown corrected until the admin text is edited.
+const fixBrand = (v: any): any =>
+    typeof v === 'string' ? v.replace(/VNGroup Tourist/g, 'Vngroup Tourist')
+    : Array.isArray(v) ? v.map(fixBrand)
+    : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, fixBrand(x)]))
+    : v;
+
+const transformTourData = (rawData: any): Tour => {
+    const apiData = fixBrand(rawData);
     // 1. Parse special_notes for inclusions/exclusions/policy
     let inclusions: string[] = [];
     let exclusions: string[] = [];
